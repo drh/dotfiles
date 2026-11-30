@@ -1,6 +1,6 @@
 [user]
 	name = David R. Hanson
-	email = drh@drhanson.net
+	email = drhanson@gmail.com
 [push]
 	default = simple
 [core]
@@ -13,3 +13,7 @@
 	helper = /usr/local/share/gcm-core/git-credential-manager
 [credential "https://dev.azure.com"]
 	useHttpPath = true
+[credential "https://gitea.com"]
+	useHttpPath = true
+	helper = 
+	helper = !GITEA_CLI_CONFIG_DIR='/Users/drh/Library/Application Support/gitea-cli' /opt/homebrew/bin/gt auth git-credential --host https://gitea.com
